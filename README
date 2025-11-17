@@ -1,0 +1,71 @@
+📌 Spring Boot Hello World
+
+This is a simple Spring Boot application that demonstrates how to create a basic REST API and return “Hello World”.
+It helps beginners understand how the Spring Boot application starts, how controllers work, and how HTTP requests are handled internally.
+
+🚀 Features
+
+Simple REST API endpoint
+
+Uses @RestController and @GetMapping
+
+Demonstrates basic Spring Boot application flow
+
+Uses embedded Tomcat server
+
+Easy to run and extend
+
+🧰 Technologies Used
+
+Java (JDK 17 or above)
+
+Spring Boot
+
+Maven
+
+Embedded Tomcat
+
+REST API
+
+🗂 Project Structure
+src/main/java/com/example/demo
+    ├── DemoApplication.java       # Main entry point
+    └── HelloController.java       # REST controller
+
+src/main/resources
+    └── application.properties
+
+📥 How to Build the Application
+
+Run the following command:
+
+mvn clean install
+
+
+or:
+
+mvn clean package
+
+
+This generates the JAR file in:
+
+target/<your-app-name>.jar
+
+▶️ How to Run the Application
+Option 1: Run using Maven
+mvn spring-boot:run
+
+Option 2: Run the JAR directly
+java -jar target/<your-app-name>.jar
+
+
+The application will start on:
+
+http://localhost:8080
+
+🌐 API Endpoint
+GET /hello
+
+Returns:
+
+Hello World
